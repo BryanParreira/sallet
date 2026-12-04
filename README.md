@@ -48,6 +48,14 @@ Lock a file or a folder with a passphrase (AES-256). Check whether a password ha
 </tr>
 </table>
 
+## Ask Sallet
+
+Ask about anything you see, on a Mac. Open it from the sparkle at the top, or with Command-K, and ask in your own words. It answers about the page in front of you, on your Mac, without the internet. Where there is no assistant on the Mac, Sallet answers in its own words.
+
+<div align="center">
+<img src="images/ask.png" width="860" alt="Ask Sallet open over Home, answering what needs attention first">
+</div>
+
 ## When something is wrong
 
 **A plan, not a pile of alerts.** What needs you is put in order, and each step says what a tap will do.
@@ -56,7 +64,7 @@ Lock a file or a folder with a passphrase (AES-256). Check whether a password ha
 
 **You decide how much it does.** *Off*, *Ask me* (the default), or *Autopilot*, which moves aside only what is judged dangerous and tells you.
 
-**Plain words.** *Explain* says what a finding means. On a Mac with Apple Intelligence (macOS 26 or later) Apple's on-device model writes it, in English, Spanish, Portuguese, French or German. The model can make a warning stronger, never weaker.
+**Plain words.** A warning says what it means, without a tap when there is an assistant. On a Mac with Apple Intelligence (macOS 26 or later) Apple's on-device model writes it, in English, Spanish, Portuguese, French or German. The model can make a warning stronger, never weaker.
 
 <br>
 
@@ -68,7 +76,7 @@ Lock a file or a folder with a passphrase (AES-256). Check whether a password ha
 
 ## Private by design
 
-No account. No analytics. Your files, messages and results stay on your Mac.
+No account. No analytics. Your files, messages and results stay on your computer.
 
 Sallet goes online for three things only:
 
@@ -90,7 +98,7 @@ Sallet is not an antivirus and does not replace the protection built into macOS.
 2. Open it and drag **Sallet** to **Applications**.
 3. Open Sallet.
 
-Installed copies update themselves. Every update and download is signed.
+Installed copies update themselves. The Mac app, its updates and its downloads are signed.
 
 ---
 
