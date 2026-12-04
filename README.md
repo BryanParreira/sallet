@@ -4,13 +4,14 @@
 
 # Sallet
 
-### Calm security for your Mac.
+### Calm security for your computer.
 
 It tells you what needs you, in plain words, and fixes it when you say yes.
 
-[**Download for Mac**](https://github.com/BryanParreira/sallet/releases/latest)
+[**Download for Mac**](https://github.com/BryanParreira/sallet/releases/latest) · [Download for Windows (preview)](https://github.com/BryanParreira/sallet/releases/latest)
 
-macOS 15 or later · Apple silicon and Intel · Signed and notarized
+Mac: macOS 15 or later, Apple silicon and Intel, signed and notarized<br>
+Windows: Windows 10 (version 2004) or 11, x64, an unsigned preview
 
 <br>
 
@@ -99,6 +100,10 @@ Sallet is not an antivirus and does not replace the protection built into macOS.
 3. Open Sallet.
 
 Installed copies update themselves. The Mac app, its updates and its downloads are signed.
+
+### Windows preview
+
+The Windows version is early: it has fewer features than the Mac app, does not update itself yet, and has not been tested on a Windows PC. The installer, `Sallet-Setup-<version>-x64.exe`, is **not signed**, so Windows SmartScreen warns before it runs. To go on, choose *More info*, then *Run anyway*, only for a file you downloaded from this page. Its SHA-256 is listed in `SHA256SUMS` beside it.
 
 ---
 
